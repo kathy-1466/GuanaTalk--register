@@ -1,0 +1,123 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fondo general */
+body {
+    background-color: #f5f5f5;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #1f4e8c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    color: white;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar ul li {
+    cursor: pointer;
+}
+
+.profile-btn {
+    background-color: #4cd137;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* CARD DEL FORM */
+.form-card {
+    background-color: #f1d8a7;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* TITULO */
+.form-card h2 {
+    margin-bottom: 30px;
+}
+
+/* GRID DEL FORM */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+    margin-bottom: 30px;
+}
+
+/* INPUTS */
+.input-group {
+    display: flex;
+    align-items: center;
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.input-group input {
+    border: none;
+    background: transparent;
+    outline: none;
+    margin-left: 10px;
+    width: 100%;
+}
+
+/* BOTON */
+.register-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* TEXTO AYUDA */
+.help-text {
+    color: green;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* FUN FACT */
+.fun-fact {
+    margin-top: 30px;
+    background-color: #f1d8a7;
+    padding: 15px 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fun-fact span {
+    font-weight: bold;
+}
